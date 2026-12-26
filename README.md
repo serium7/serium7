@@ -1,72 +1,72 @@
 <div align="center">
 
-<img src="assets/serium7-banner.gif" width="100%" alt="Serium7 animated pixel-art banner">
+<img src="assets/serium7-banner.gif" width="100%" alt="Pixel-art night workspace with a character working at a computer">
 
-# serium7
-
-**Cybersecurity Analyst · DFIR · Threat Intelligence**
+**serium7**  
+Cybersecurity Analyst · DFIR · Threat Intelligence
 
 </div>
 
 ---
 
-## About
+<img src="assets/section-01.png" width="100%" alt="01 About">
 
 I'm interested in digital forensics, incident response, threat intelligence, and network security. I enjoy investigating digital artifacts, analyzing network activity, and continuously developing my technical skills.
 
-## Areas of Focus
+<img src="assets/section-02.png" width="100%" alt="02 Current focus">
 
 - Digital Forensics & Incident Response (DFIR)
 - Network traffic analysis
 - Threat Intelligence
 - Cybersecurity research
 
-## Technical Skills
+<img src="assets/section-03.png" width="100%" alt="03 Technical skills">
 
 **Programming**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
+<p>
+  <img src="assets/skills-programming.png" alt="JavaScript and Python icons">
+</p>
 
-**Network & Security Tools**
+**Network & Security**
 
-![Wireshark](https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=1679A7)
-![NetworkMiner](https://img.shields.io/badge/NetworkMiner-161B22?style=flat-square)
-![Brim](https://img.shields.io/badge/Brim-161B22?style=flat-square)
-![tcpdump](https://img.shields.io/badge/tcpdump-161B22?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-161B22?style=flat-square&logo=splunk&logoColor=65A637)
+<p>
+  <img src="assets/skills-network.png" alt="Wireshark, NetworkMiner, Brim, tcpdump and Splunk icons">
+</p>
 
 **Digital Forensics**
 
-![Autopsy](https://img.shields.io/badge/Autopsy-161B22?style=flat-square)
+<p>
+  <img src="assets/skills-forensics.png" alt="Autopsy icon">
+</p>
 
 **Operating Systems**
 
-![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=0078D4)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
+<p>
+  <img src="assets/skills-systems.png" alt="Windows and Linux icons">
+</p>
 
-## Selected Projects
-
-<div align="center">
-
-<a href="https://github.com/serium7/node-app-notes">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=node-app-notes&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF" alt="node-app-notes repository card">
-</a>
-<a href="https://github.com/serium7/Sub-Bookshelf-Api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=Sub-Bookshelf-Api&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF" alt="Sub-Bookshelf-Api repository card">
-</a>
-
-</div>
-
-## GitHub Stats
+<img src="assets/section-04.png" width="100%" alt="04 Selected work">
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=serium7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF&text_color=D6DEE8" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=serium7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&text_color=D6DEE8" alt="Most used languages">
-
+  <a href="https://github.com/serium7/node-app-notes">
+    <img src="assets/project-node-app-notes.png" width="48%" alt="node-app-notes project card">
+  </a>
+  <a href="https://github.com/serium7/Sub-Bookshelf-Api">
+    <img src="assets/project-sub-bookshelf-api.png" width="48%" alt="Sub-Bookshelf-Api project card">
+  </a>
 </div>
 
-## Contact
+<img src="assets/section-05.png" width="100%" alt="05 GitHub activity">
 
-- GitHub: [@serium7](https://github.com/serium7)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph animation" width="100%">
+</div>
+
+<img src="assets/section-06.png" width="100%" alt="06 Connect">
+
+<div align="center">
+  <a href="https://github.com/serium7">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" alt="GitHub">
+  </a>
+</div>
