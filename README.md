@@ -1,70 +1,146 @@
+
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="assets/banner-mono.png" alt="Banner" width="100%" />
+<img src="assets/serium7-banner.png" width="100%" alt="Serium7 Manga Banner"/>
 
 <br/>
 
-![Stars](https://img.shields.io/badge/STARS-13-111317?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
-![Forks](https://img.shields.io/badge/FORKS-0-111317?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117)
-![Followers](https://img.shields.io/badge/FOLLOWERS-2-111317?style=for-the-badge&logo=users&logoColor=white&labelColor=0d1117)
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=16&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=CYBERSECURITY+ANALYST;DIGITAL+FORENSICS+%26+INCIDENT+RESPONSE;LEARN.+BUILD.+REPEAT." alt="Typing SVG"/>
 
 </div>
 
 ---
 
-<h3 align="center">Know About Me</h3>
+<!-- ================= ABOUT ================= -->
+
+## 01 / ABOUT ME
 
 <table>
-  <tr>
-    <td width="190" align="center">
-      <img src="assets/avatar-mono.png" width="150" alt="Portrait" />
-    </td>
-    <td>
-      <b>Hey there! I'm [Nama Anda]</b><br/><br/>
-      Tulis ringkasan singkat tentang fokus Anda (misalnya DFIR, blue team, atau pengembangan aplikasi) serta gaya kerja Anda.
-    </td>
-  </tr>
+<tr>
+<td width="30%" align="center" valign="middle">
+
+<img src="https://github.com/serium7.png" width="180" alt="Serium7 profile picture"/>
+
+**SERIUM7**
+
+*Cybersecurity Analyst*
+
+`INDONESIA`
+
+</td>
+<td width="70%" valign="middle">
+
+### Hi, I'm Ahamad Azriel Friyansyah.
+
+Also known as **Serium** — a cybersecurity enthusiast focused on the **Blue Team**, particularly Digital Forensics and Incident Response (DFIR).
+
+I enjoy understanding how security incidents happen, investigating digital evidence, and learning how to detect and respond to threats.
+
+> "Learn, Build, Repeat."
+
+</td>
+</tr>
 </table>
 
 ---
 
-<h3 align="center">Top Projects</h3>
+## 02 / AREAS OF INTEREST
 
 <table>
-  <tr>
-    <td>
-      <p><code>PROYEK-1</code> — Deskripsi singkat proyek pertama.</p>
-      <p><code>PROYEK-2</code> — Deskripsi singkat proyek kedua.</p>
-    </td>
-    <td width="150" align="center">
-      <img src="assets/mascot-mono.png" width="120" alt="Mascot" />
-    </td>
-  </tr>
+<tr>
+<td width="33%" align="center">
+
+### DFIR
+
+Digital Forensics  
+Incident Response
+
+</td>
+<td width="33%" align="center">
+
+### THREAT INTEL
+
+Threat Research  
+Threat Analysis
+
+</td>
+<td width="33%" align="center">
+
+### OSINT
+
+Open Source  
+Intelligence
+
+</td>
+</tr>
 </table>
 
 ---
 
-<h3 align="center">Tech Stack</h3>
+## 03 / TECHNICAL ARSENAL
 
-| Kategori | Tools / Stack |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/PYTHON-111317?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/BASH-111317?style=flat-square&logo=gnubash&logoColor=white) |
-| **Security / DFIR** | ![Linux](https://img.shields.io/badge/LINUX-111317?style=flat-square&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/WIRESHARK-111317?style=flat-square&logo=wireshark&logoColor=white) |
-| **Tools** | ![VS Code](https://img.shields.io/badge/VS%20CODE-111317?style=flat-square&logo=visualstudiocode&logoColor=white) ![Git](https://img.shields.io/badge/GIT-111317?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-111317?style=flat-square&logo=github&logoColor=white) |
+### Programming
+
+<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+
+### Development Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub"/>
+
+### Operating Systems
+
+<img src="https://skillicons.dev/icons?i=windows,linux" alt="Windows and Linux"/>
+
+### Security & Forensics Tools
+
+`Wireshark` · `NetworkMiner` · `Brim` · `Splunk`  
+`tcpdump` · `Autopsy` · `Zeek`
 
 ---
 
-<h3 align="center">Connect</h3>
+## 04 / SELECTED WORK
 
-<p align="center">
-  <a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GITHUB-111317?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LINKEDIN-111317?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<sub>PROJECT ARCHIVE — CURRENTLY IN DEVELOPMENT</sub>
+
+I am currently building my knowledge and practical experience in cybersecurity.
+
+More investigations, labs, and projects will be featured here as they develop.
+
+---
+
+## 05 / CURRENT FOCUS
+
+- Improving DFIR investigation skills.
+- Exploring network traffic analysis.
+- Learning threat intelligence workflows.
+- Practicing digital forensic techniques.
+
+---
+
+## 06 / FIND ME
+
+<p align="left">
+<a href="https://github.com/serium7">
+<img src="https://img.shields.io/badge/GitHub-SERIUM7-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 </p>
 
 ---
 
-<h3 align="center">Contribution</h3>
+<div align="center">
 
-<p align="center">
-  <img src="assets/contributions.svg" width="100%" alt="Contribution graph" />
-</p>
+**SERIUM7 — LEARN. BUILD. REPEAT.**
+
+<sub>END OF TRANSMISSION // 2026</sub>
+
+</div>
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
