@@ -1,104 +1,146 @@
-<p align="center">
-  <img src="assets/serium7-banner.png" width="100%" alt="SERIUM7 — Cybersecurity Analyst" />
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=FFFFFF&center=true&vCenter=true&width=520&lines=Cybersecurity+Analyst;Blue+Team+%7C+DFIR;Threat+Intelligence+%7C+OSINT;Learn%2C+Build%2C+Repeat." alt="Typing introduction" />
-</p>
+<!-- ================= HEADER ================= -->
 
-<p align="center">
-  <a href="https://github.com/serium7">
-    <img src="https://img.shields.io/badge/GitHub-serium7-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/BASED_IN-INDONESIA-181818?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Indonesia" />
-</p>
+<div align="center">
+
+<img src="assets/serium7-banner.png" width="100%" alt="Serium7 Manga Banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=16&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=CYBERSECURITY+ANALYST;DIGITAL+FORENSICS+%26+INCIDENT+RESPONSE;LEARN.+BUILD.+REPEAT." alt="Typing SVG"/>
+
+</div>
 
 ---
 
-## 01 / ABOUT
+<!-- ================= ABOUT ================= -->
+
+## 01 / ABOUT ME
 
 <table>
-  <tr>
-    <td width="24%" align="center" valign="middle">
-      <img src="https://github.com/serium7.png" width="132" alt="Serium7 profile avatar" />
-    </td>
-    <td valign="middle">
-      **Ahamad Azriel Friyansyah** · `serium7`
+<tr>
+<td width="30%" align="center" valign="middle">
 
-      Hi, I’m Ahamad Azriel Friyansyah, also known as serium7. I’m passionate about the **blue team** side of things, specifically **Digital Forensics and Incident Response (DFIR)**.
+<img src="https://github.com/serium7.png" width="180" alt="Serium7 profile picture"/>
 
-      <br/>
-      <sub>Learn, Build, Repeat.</sub>
-    </td>
-  </tr>
+**SERIUM7**
+
+*Cybersecurity Analyst*
+
+`INDONESIA`
+
+</td>
+<td width="70%" valign="middle">
+
+### Hi, I'm Ahamad Azriel Friyansyah.
+
+Also known as **Serium** — a cybersecurity enthusiast focused on the **Blue Team**, particularly Digital Forensics and Incident Response (DFIR).
+
+I enjoy understanding how security incidents happen, investigating digital evidence, and learning how to detect and respond to threats.
+
+> "Learn, Build, Repeat."
+
+</td>
+</tr>
 </table>
 
-## 02 / FOCUS AREAS
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/01-Digital_Forensics_%26_Incident_Response-222222?style=flat-square&labelColor=111111" alt="DFIR" />
-  <img src="https://img.shields.io/badge/02-Threat_Intelligence-222222?style=flat-square&labelColor=111111" alt="Threat Intelligence" />
-  <img src="https://img.shields.io/badge/03-OSINT-222222?style=flat-square&labelColor=111111" alt="OSINT" />
-</p>
+## 02 / AREAS OF INTEREST
 
-## 03 / TOOLS & TECHNOLOGIES
+<table>
+<tr>
+<td width="33%" align="center">
 
-**Programming**
-<p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-</p>
+### DFIR
 
-**Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="VS Code, Git, GitHub" />
-</p>
+Digital Forensics  
+Incident Response
 
-**Operating systems**
-<p>
-  <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" alt="Windows and Linux" />
-</p>
+</td>
+<td width="33%" align="center">
 
-**Cybersecurity & DFIR**
-<p>
-  <code>Wireshark</code> &nbsp;
-  <code>NetworkMiner</code> &nbsp;
-  <code>Brim</code> &nbsp;
-  <code>Splunk</code> &nbsp;
-  <code>tcpdump</code> &nbsp;
-  <code>Autopsy</code> &nbsp;
-  <code>Zeek</code>
-</p>
+### THREAT INTEL
+
+Threat Research  
+Threat Analysis
+
+</td>
+<td width="33%" align="center">
+
+### OSINT
+
+Open Source  
+Intelligence
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / TECHNICAL ARSENAL
+
+### Programming
+
+<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+
+### Development Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub"/>
+
+### Operating Systems
+
+<img src="https://skillicons.dev/icons?i=windows,linux" alt="Windows and Linux"/>
+
+### Security & Forensics Tools
+
+`Wireshark` · `NetworkMiner` · `Brim` · `Splunk`  
+`tcpdump` · `Autopsy` · `Zeek`
+
+---
 
 ## 04 / SELECTED WORK
 
-<p align="center">
-  <sub>Project highlights will be added here as they are ready.</sub>
-  <br/>
-  <i>Currently building and learning.</i>
-</p>
+<sub>PROJECT ARCHIVE — CURRENTLY IN DEVELOPMENT</sub>
 
-## 05 / CURRENTLY EXPLORING
+I am currently building my knowledge and practical experience in cybersecurity.
 
-- Digital Forensics & Incident Response
-- Network traffic and digital artifact analysis
-- Threat Intelligence
-- OSINT methodologies
-- Python for security workflows
+More investigations, labs, and projects will be featured here as they develop.
 
-## 06 / CONTRIBUTION
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
-</p>
+## 05 / CURRENT FOCUS
 
-<p align="center">
-  <sub>CONSISTENCY OVER NOISE · LEARN, BUILD, REPEAT.</sub>
+- Improving DFIR investigation skills.
+- Exploring network traffic analysis.
+- Learning threat intelligence workflows.
+- Practicing digital forensic techniques.
+
+---
+
+## 06 / FIND ME
+
+<p align="left">
+<a href="https://github.com/serium7">
+<img src="https://img.shields.io/badge/GitHub-SERIUM7-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 </p>
 
 ---
 
-<p align="center">
-  <a href="https://github.com/serium7">GITHUB</a>
-  &nbsp;·&nbsp;
-  <sub>Serium7</sub>
-</p>
+<div align="center">
+
+**SERIUM7 — LEARN. BUILD. REPEAT.**
+
+<sub>END OF TRANSMISSION // 2026</sub>
+
+</div>
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
