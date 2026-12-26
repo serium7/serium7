@@ -1,146 +1,72 @@
-
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="assets/serium7-banner.png" width="100%" alt="Serium7 Manga Banner"/>
+<img src="assets/serium7-banner.gif" width="100%" alt="Serium7 animated pixel-art banner">
 
-<br/>
+# serium7
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=16&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=CYBERSECURITY+ANALYST;DIGITAL+FORENSICS+%26+INCIDENT+RESPONSE;LEARN.+BUILD.+REPEAT." alt="Typing SVG"/>
+**Cybersecurity Analyst · DFIR · Threat Intelligence**
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ================= -->
+## About
 
-## 01 / ABOUT ME
+I'm interested in digital forensics, incident response, threat intelligence, and network security. I enjoy investigating digital artifacts, analyzing network activity, and continuously developing my technical skills.
 
-<table>
-<tr>
-<td width="30%" align="center" valign="middle">
+## Areas of Focus
 
-<img src="https://github.com/serium7.png" width="180" alt="Serium7 profile picture"/>
+- Digital Forensics & Incident Response (DFIR)
+- Network traffic analysis
+- Threat Intelligence
+- Cybersecurity research
 
-**SERIUM7**
+## Technical Skills
 
-*Cybersecurity Analyst*
+**Programming**
 
-`INDONESIA`
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
 
-</td>
-<td width="70%" valign="middle">
+**Network & Security Tools**
 
-### Hi, I'm Ahamad Azriel Friyansyah.
+![Wireshark](https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=1679A7)
+![NetworkMiner](https://img.shields.io/badge/NetworkMiner-161B22?style=flat-square)
+![Brim](https://img.shields.io/badge/Brim-161B22?style=flat-square)
+![tcpdump](https://img.shields.io/badge/tcpdump-161B22?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-161B22?style=flat-square&logo=splunk&logoColor=65A637)
 
-Also known as **Serium** — a cybersecurity enthusiast focused on the **Blue Team**, particularly Digital Forensics and Incident Response (DFIR).
+**Digital Forensics**
 
-I enjoy understanding how security incidents happen, investigating digital evidence, and learning how to detect and respond to threats.
+![Autopsy](https://img.shields.io/badge/Autopsy-161B22?style=flat-square)
 
-> "Learn, Build, Repeat."
+**Operating Systems**
 
-</td>
-</tr>
-</table>
+![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=0078D4)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
 
----
+## Selected Projects
 
-## 02 / AREAS OF INTEREST
+<div align="center">
 
-<table>
-<tr>
-<td width="33%" align="center">
-
-### DFIR
-
-Digital Forensics  
-Incident Response
-
-</td>
-<td width="33%" align="center">
-
-### THREAT INTEL
-
-Threat Research  
-Threat Analysis
-
-</td>
-<td width="33%" align="center">
-
-### OSINT
-
-Open Source  
-Intelligence
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / TECHNICAL ARSENAL
-
-### Programming
-
-<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
-
-### Development Environment
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub"/>
-
-### Operating Systems
-
-<img src="https://skillicons.dev/icons?i=windows,linux" alt="Windows and Linux"/>
-
-### Security & Forensics Tools
-
-`Wireshark` · `NetworkMiner` · `Brim` · `Splunk`  
-`tcpdump` · `Autopsy` · `Zeek`
-
----
-
-## 04 / SELECTED WORK
-
-<sub>PROJECT ARCHIVE — CURRENTLY IN DEVELOPMENT</sub>
-
-I am currently building my knowledge and practical experience in cybersecurity.
-
-More investigations, labs, and projects will be featured here as they develop.
-
----
-
-## 05 / CURRENT FOCUS
-
-- Improving DFIR investigation skills.
-- Exploring network traffic analysis.
-- Learning threat intelligence workflows.
-- Practicing digital forensic techniques.
-
----
-
-## 06 / FIND ME
-
-<p align="left">
-<a href="https://github.com/serium7">
-<img src="https://img.shields.io/badge/GitHub-SERIUM7-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://github.com/serium7/node-app-notes">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=node-app-notes&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF" alt="node-app-notes repository card">
 </a>
-</p>
-
----
-
-<div align="center">
-
-**SERIUM7 — LEARN. BUILD. REPEAT.**
-
-<sub>END OF TRANSMISSION // 2026</sub>
+<a href="https://github.com/serium7/Sub-Bookshelf-Api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=Sub-Bookshelf-Api&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF" alt="Sub-Bookshelf-Api repository card">
+</a>
 
 </div>
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=serium7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&icon_color=70D6FF&text_color=D6DEE8" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=serium7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8AFB&text_color=D6DEE8" alt="Most used languages">
 
 </div>
+
+## Contact
+
+- GitHub: [@serium7](https://github.com/serium7)
