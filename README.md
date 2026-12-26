@@ -1,153 +1,72 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:21180F,50:604018,100:9A671F&height=180&section=header&text=SERIUM7&fontSize=55&fontColor=F5C46B&fontAlignY=42&desc=SECURITY%20ANALYST%20%7C%20DFIR%20%26%20THREAT%20INTELLIGENCE&descSize=13&descAlignY=68&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:21180F,50:604018,100:9A671F\&height=180\&section=header\&text=SERIUM7\&fontSize=55\&fontColor=F5C46B\&fontAlignY=42\&desc=SECURITY%20ANALYST%20%7C%20DFIR%20%26%20THREAT%20INTELLIGENCE\&descSize=13\&descAlignY=68\&font=Press%20Start%202P)" />
+<img src="assets/serium7-banner.gif" width="100%" alt="Pixel-art night workspace with a character working at a computer">
 
-**Every intrusion leaves a trail — I focus on finding it.**
+**serium7**  
+Cybersecurity Analyst · DFIR · Threat Intelligence
 
-`DIGITAL FORENSICS` · `THREAT INTELLIGENCE` · `NETWORK SECURITY`
-
-\</div>
-
----
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=01%20%2F%2F%20ABOUT%20ME&fontSize=17&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=01%20%2F%2F%20ABOUT%20ME\&fontSize=17\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
-
-Hi! I'm **Serium7**, a Security Analyst focused on Digital Forensics & Incident Response (DFIR), Threat Intelligence, and Network Security.
-
-I dig into digital artifacts, dissect network traffic, and track threat activity to understand what happened, how it happened, and what comes next.
-
-**My approach:**
-
-- 🔎 Investigate digital evidence and forensic artifacts.
-- 📡 Analyze network traffic and suspicious activity.
-- 🛡️ Explore threat intelligence and adversary techniques.
-- ⚙️ Develop scripts and practical security tools.
-
-**Status:** Open to cybersecurity opportunities, collaborations, and connecting with security professionals.
+</div>
 
 ---
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=02%20%2F%2F%20CURRENT%20MISSIONS&fontSize=15&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=02%20%2F%2F%20CURRENT%20MISSIONS\&fontSize=15\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
+<img src="assets/section-01.png" width="100%" alt="01 About">
 
-| Mission                      | Focus                                       |
-| :--------------------------- | :------------------------------------------ |
-| `[01]` Digital Forensics     | Evidence examination and artifact analysis  |
-| `[02]` Network Investigation | Traffic inspection and network monitoring   |
-| `[03]` Threat Intelligence   | OSINT, IOC analysis, and adversary tracking |
-| `[04]` Security Automation   | Python, Bash, and PowerShell                |
+I'm interested in digital forensics, incident response, threat intelligence, and network security. I enjoy investigating digital artifacts, analyzing network activity, and continuously developing my technical skills.
 
----
+<img src="assets/section-02.png" width="100%" alt="02 Current focus">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=03%20%2F%2F%20SELECTED%20WORK&fontSize=15&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=03%20%2F%2F%20SELECTED%20WORK\&fontSize=15\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
+- Digital Forensics & Incident Response (DFIR)
+- Network traffic analysis
+- Threat Intelligence
+- Cybersecurity research
 
-\<div align="center">
+<img src="assets/section-03.png" width="100%" alt="03 Technical skills">
 
-\<a href="[https://github.com/serium7/Sub-Bookshelf-Api](https://github.com/serium7/Sub-Bookshelf-Api)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=Sub-Bookshelf-Api&theme=gruvbox&hide_border=true&bg_color=21180F&title_color=F5C46B&icon_color=D99B35&text_color=E9D9BC](https://github-readme-stats.vercel.app/api/pin/?username=serium7\&repo=Sub-Bookshelf-Api\&theme=gruvbox\&hide_border=true\&bg_color=21180F\&title_color=F5C46B\&icon_color=D99B35\&text_color=E9D9BC)" width="48%" /> \</a> \<a href="[https://github.com/serium7/node-app-notes](https://github.com/serium7/node-app-notes)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=serium7&repo=node-app-notes&theme=gruvbox&hide_border=true&bg_color=21180F&title_color=F5C46B&icon_color=D99B35&text_color=E9D9BC](https://github-readme-stats.vercel.app/api/pin/?username=serium7\&repo=node-app-notes\&theme=gruvbox\&hide_border=true\&bg_color=21180F\&title_color=F5C46B\&icon_color=D99B35\&text_color=E9D9BC)" width="48%" /> \</a>
+**Programming**
 
-\</div>
+<p>
+  <img src="assets/skills-programming.png" alt="JavaScript and Python icons">
+</p>
 
-### ◈ Sub-Bookshelf-Api
+**Network & Security**
 
-RESTful bookshelf API built with JavaScript, demonstrating backend logic, API routing, and data handling.
+<p>
+  <img src="assets/skills-network.png" alt="Wireshark, NetworkMiner, Brim, tcpdump and Splunk icons">
+</p>
 
-`JavaScript` `REST API`
+**Digital Forensics**
 
-[→ Explore repository](https://github.com/serium7/Sub-Bookshelf-Api)
+<p>
+  <img src="assets/skills-forensics.png" alt="Autopsy icon">
+</p>
 
-### ◈ node-app-notes
+**Operating Systems**
 
-A Node.js notes application showcasing server-side application structure and CRUD operations.
+<p>
+  <img src="assets/skills-systems.png" alt="Windows and Linux icons">
+</p>
 
-`JavaScript` `Node.js`
+<img src="assets/section-04.png" width="100%" alt="04 Selected work">
 
-[→ Explore repository](https://github.com/serium7/node-app-notes)
+<div align="center">
+  <a href="https://github.com/serium7/node-app-notes">
+    <img src="assets/project-node-app-notes.png" width="48%" alt="node-app-notes project card">
+  </a>
+  <a href="https://github.com/serium7/Sub-Bookshelf-Api">
+    <img src="assets/project-sub-bookshelf-api.png" width="48%" alt="Sub-Bookshelf-Api project card">
+  </a>
+</div>
 
-> **NEXT INVESTIGATION:** DFIR case studies, threat intelligence research, and network analysis write-ups.
+<img src="assets/section-05.png" width="100%" alt="05 GitHub activity">
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph animation" width="100%">
+</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=04%20%2F%2F%20MY%20ARSENAL&fontSize=17&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=04%20%2F%2F%20MY%20ARSENAL\&fontSize=17\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
+<img src="assets/section-06.png" width="100%" alt="06 Connect">
 
-### ◈ DIGITAL FORENSICS & INCIDENT RESPONSE
-
-\<img src="[https://img.shields.io/badge/Autopsy-9B681F?style=flat-square](https://img.shields.io/badge/Autopsy-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Eric_Zimmerman_Tools-9B681F?style=flat-square](https://img.shields.io/badge/Eric_Zimmerman_Tools-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/The_Sleuth_Kit-9B681F?style=flat-square](https://img.shields.io/badge/The_Sleuth_Kit-9B681F?style=flat-square)" />
-
-### ◈ NETWORK SECURITY & TRAFFIC ANALYSIS
-
-\<img src="[https://img.shields.io/badge/Wireshark-D99B35?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-D99B35?style=flat-square\&logo=wireshark\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Zeek-9B681F?style=flat-square](https://img.shields.io/badge/Zeek-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Suricata-9B681F?style=flat-square](https://img.shields.io/badge/Suricata-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Snort-9B681F?style=flat-square](https://img.shields.io/badge/Snort-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/tcpdump-9B681F?style=flat-square](https://img.shields.io/badge/tcpdump-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/NetworkMiner-9B681F?style=flat-square](https://img.shields.io/badge/NetworkMiner-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Brim-9B681F?style=flat-square](https://img.shields.io/badge/Brim-9B681F?style=flat-square)" />
-
-### ◈ SIEM & LOG ANALYSIS
-
-\<img src="[https://img.shields.io/badge/Splunk-D99B35?style=flat-square&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-D99B35?style=flat-square\&logo=splunk\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Windows_Event_Logs-9B681F?style=flat-square](https://img.shields.io/badge/Windows_Event_Logs-9B681F?style=flat-square)" />
-
-### ◈ THREAT INTELLIGENCE & OSINT
-
-\<img src="[https://img.shields.io/badge/VirusTotal-D99B35?style=flat-square&logo=virustotal&logoColor=white](https://img.shields.io/badge/VirusTotal-D99B35?style=flat-square\&logo=virustotal\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/AbuseIPDB-9B681F?style=flat-square](https://img.shields.io/badge/AbuseIPDB-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Shodan-D99B35?style=flat-square&logo=shodan&logoColor=white](https://img.shields.io/badge/Shodan-D99B35?style=flat-square\&logo=shodan\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/URLScan.io-9B681F?style=flat-square](https://img.shields.io/badge/URLScan.io-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/MITRE_ATT%26CK-9B681F?style=flat-square](https://img.shields.io/badge/MITRE_ATT%26CK-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Cyber_Kill_Chain-9B681F?style=flat-square](https://img.shields.io/badge/Cyber_Kill_Chain-9B681F?style=flat-square)" />
-
-### ◈ SCRIPTING & AUTOMATION
-
-\<img src="[https://img.shields.io/badge/Python-D99B35?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-D99B35?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Bash-9B681F?style=flat-square&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-9B681F?style=flat-square\&logo=gnubash\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/PowerShell-9B681F?style=flat-square&logo=powershell&logoColor=white](https://img.shields.io/badge/PowerShell-9B681F?style=flat-square\&logo=powershell\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQL-9B681F?style=flat-square](https://img.shields.io/badge/SQL-9B681F?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Sigma_Rules-9B681F?style=flat-square](https://img.shields.io/badge/Sigma_Rules-9B681F?style=flat-square)" />
-
-### ◈ SYSTEMS & ENVIRONMENT
-
-\<img src="[https://img.shields.io/badge/Linux-D99B35?style=flat-square&logo=linux&logoColor=white](https://img.shields.io/badge/Linux-D99B35?style=flat-square\&logo=linux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Windows-9B681F?style=flat-square&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-9B681F?style=flat-square\&logo=windows\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Docker-9B681F?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-9B681F?style=flat-square\&logo=docker\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Git-9B681F?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-9B681F?style=flat-square\&logo=git\&logoColor=white)" />
-
----
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=05%20%2F%2F%20GITHUB%20ACTIVITY&fontSize=15&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=05%20%2F%2F%20GITHUB%20ACTIVITY\&fontSize=15\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
-
-\<div align="center">
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=serium7&bg_color=21180F&color=F5C46B&line=D99B35&point=FFDA85&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=serium7\&bg_color=21180F\&color=F5C46B\&line=D99B35\&point=FFDA85\&area=true\&hide_border=true)" />
-
-\</div>
-
----
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:392817,100:76501F&height=55&section=header&text=06%20%2F%2F%20ESTABLISH%20CONNECTION&fontSize=14&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:392817,100:76501F\&height=55\&section=header\&text=06%20%2F%2F%20ESTABLISH%20CONNECTION\&fontSize=14\&fontColor=F5C46B\&font=Press%20Start%202P)" width="100%" />
-
-\<div align="center">
-
-**Have an investigation, opportunity, or interesting security project?**
-
-I'm always happy to connect with fellow security enthusiasts, DFIR analysts, and hiring teams.
-
-\<a href="[https://www.linkedin.com/in/ahmadazrielfriyansyah](https://www.linkedin.com/in/ahmadazrielfriyansyah)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-D99B35?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-D99B35?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="mailto\:azrdfyh876\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-CONTACT-9B681F?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT-9B681F?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:9A671F,50:604018,100:21180F&height=100&section=footer&text=INVESTIGATE.%20ANALYZE.%20UNDERSTAND.&fontSize=17&fontColor=F5C46B&font=Press%20Start%202P](https://capsule-render.vercel.app/api?type=rect\&color=0:9A671F,50:604018,100:21180F\&height=100\&section=footer\&text=INVESTIGATE.%20ANALYZE.%20UNDERSTAND.\&fontSize=17\&fontColor=F5C46B\&font=Press%20Start%202P)" />
-
-\<sub>◈ SERIUM7 // ALWAYS FOLLOWING THE TRAIL ◈\</sub>
-
-\</div>
+<div align="center">
+  <a href="https://github.com/serium7">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" alt="GitHub">
+  </a>
+</div>
