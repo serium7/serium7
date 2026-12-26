@@ -23,9 +23,9 @@
       <img src="https://github.com/serium7.png" width="132" alt="Serium7 profile avatar" />
     </td>
     <td valign="middle">
-      **Ahmad Azriel Friyansyah** · `serium7`
+      **Ahamad Azriel Friyansyah** · `serium7`
 
-      Hi, I’m Ahmad Azriel Friyansyah, also known as serium7. I’m passionate about the **blue team** side of things, specifically **Digital Forensics and Incident Response (DFIR)**.
+      Hi, I’m Ahamad Azriel Friyansyah, also known as serium7. I’m passionate about the **blue team** side of things, specifically **Digital Forensics and Incident Response (DFIR)**.
 
       <br/>
       <sub>Learn, Build, Repeat.</sub>
