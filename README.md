@@ -1,124 +1,104 @@
-## Hi there 👋
-
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:292929&height=190&section=header&text=SERIUM7&fontSize=65&fontColor=FFFFFF&fontAlignY=42&font=Permanent+Marker&animation=fadeIn" width="100%" alt="SERIUM7 Manga Banner"/>
+<p align="center">
+  <img src="assets/serium7-banner.png" width="100%" alt="SERIUM7 — Cybersecurity Analyst" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/serium7.png" width="125" height="125" style="border-radius:50%;" alt="Serium7 Profile Picture"/>
-</p>
-
-<h3 align="center">SERIUM</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=Cybersecurity+Analyst;Blue+Team+Enthusiast;Digital+Forensics+%26+Incident+Response;Learn%2C+Build%2C+Repeat." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=FFFFFF&center=true&vCenter=true&width=520&lines=Cybersecurity+Analyst;Blue+Team+%7C+DFIR;Threat+Intelligence+%7C+OSINT;Learn%2C+Build%2C+Repeat." alt="Typing introduction" />
 </p>
 
 <p align="center">
   <a href="https://github.com/serium7">
-    <img src="https://img.shields.io/badge/GitHub-Serium7-FFFFFF?style=flat-square&logo=github&logoColor=000000" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-serium7-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Indonesia-FFFFFF?style=flat-square&logo=googlemaps&logoColor=000000" alt="Location"/>
-  <img src="https://img.shields.io/badge/Focus-Blue%20Team-FFFFFF?style=flat-square&logo=shield&logoColor=000000" alt="Blue Team"/>
+  <img src="https://img.shields.io/badge/BASED_IN-INDONESIA-181818?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Indonesia" />
 </p>
 
 ---
 
-## 01. About Me
+## 01 / ABOUT
 
-> *"Learn, Build, Repeat."*
+<table>
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://github.com/serium7.png" width="132" alt="Serium7 profile avatar" />
+    </td>
+    <td valign="middle">
+      **Ahamad Azriel Friyansyah** · `serium7`
 
-Hi, I'm **Ahamad Azriel Friyansyah**, also known as **serium7**.
+      Hi, I’m Ahamad Azriel Friyansyah, also known as serium7. I’m passionate about the **blue team** side of things, specifically **Digital Forensics and Incident Response (DFIR)**.
 
-I'm passionate about the **Blue Team** side of cybersecurity, specifically **Digital Forensics and Incident Response (DFIR)**.
+      <br/>
+      <sub>Learn, Build, Repeat.</sub>
+    </td>
+  </tr>
+</table>
 
-I'm interested in investigating security incidents, analyzing digital evidence, understanding network activities, and exploring threat intelligence.
+## 02 / FOCUS AREAS
 
-I believe that learning is a continuous process. Every investigation and every experiment is an opportunity to understand something new.
-
----
-
-## 02. Areas of Interest
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Digital_Forensics-000000?style=for-the-badge&logo=files&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Incident_Response-000000?style=for-the-badge&logo=shield-check&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Threat_Intelligence-000000?style=for-the-badge&logo=target&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OSINT-000000?style=for-the-badge&logo=search&logoColor=white"/>
+<p align="left">
+  <img src="https://img.shields.io/badge/01-Digital_Forensics_%26_Incident_Response-222222?style=flat-square&labelColor=111111" alt="DFIR" />
+  <img src="https://img.shields.io/badge/02-Threat_Intelligence-222222?style=flat-square&labelColor=111111" alt="Threat Intelligence" />
+  <img src="https://img.shields.io/badge/03-OSINT-222222?style=flat-square&labelColor=111111" alt="OSINT" />
 </p>
 
----
+## 03 / TOOLS & TECHNOLOGIES
 
-## 03. Tech Stack & Tools
-
-**Programming Language**
-
+**Programming**
 <p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
 </p>
 
-**Development Tools**
-
+**Development**
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="VS Code, Git, GitHub" />
 </p>
 
-**Operating Systems**
-
+**Operating systems**
 <p>
-  <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" alt="Operating systems"/>
+  <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" alt="Windows and Linux" />
 </p>
 
-**Cybersecurity & DFIR Tools**
-
+**Cybersecurity & DFIR**
 <p>
-  <img src="https://img.shields.io/badge/Wireshark-000000?style=flat-square&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NetworkMiner-000000?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Brim-000000?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/tcpdump-000000?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Autopsy-000000?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zeek-000000?style=flat-square&logoColor=white"/>
+  <code>Wireshark</code> &nbsp;
+  <code>NetworkMiner</code> &nbsp;
+  <code>Brim</code> &nbsp;
+  <code>Splunk</code> &nbsp;
+  <code>tcpdump</code> &nbsp;
+  <code>Autopsy</code> &nbsp;
+  <code>Zeek</code>
 </p>
 
----
-
-## 04. Current Focus
-
-- Exploring Digital Forensics & Incident Response.
-- Analyzing network traffic and digital artifacts.
-- Learning more about Threat Intelligence.
-- Exploring OSINT techniques.
-- Improving Python programming skills.
-
----
-
-## 05. GitHub Activity
+## 04 / SELECTED WORK
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=serium7&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=AAAAAA&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-</p>
-
----
-
-## 06. Connect With Me
-
-<p align="center">
-  <a href="https://github.com/serium7">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>「 Learn, Build, Repeat. 」</sub>
+  <sub>Project highlights will be added here as they are ready.</sub>
   <br/>
-  <sub>Designed by Serium7</sub>
+  <i>Currently building and learning.</i>
+</p>
+
+## 05 / CURRENTLY EXPLORING
+
+- Digital Forensics & Incident Response
+- Network traffic and digital artifact analysis
+- Threat Intelligence
+- OSINT methodologies
+- Python for security workflows
+
+## 06 / CONTRIBUTION
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/serium7/serium7/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:292929,100:000000&height=100&section=footer" width="100%" alt="Footer"/>
+  <sub>CONSISTENCY OVER NOISE · LEARN, BUILD, REPEAT.</sub>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/serium7">GITHUB</a>
+  &nbsp;·&nbsp;
+  <sub>Serium7</sub>
 </p>
