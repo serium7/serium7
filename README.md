@@ -35,7 +35,6 @@ interests:
   - Digital Forensics & Incident Response
   - Threat Intelligence
   - Security Research
-  - Software Development
 
 mindset: "Learn. Investigate. Improve."
 ```
